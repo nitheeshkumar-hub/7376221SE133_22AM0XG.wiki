@@ -1,4 +1,3 @@
-
 Welcome to the 7376221SE133_22AM0XG wiki!
 # Step 1: Created Accounts in DockerHub ,LinkedIn ,GitHub.
 # Step 2 : Install Docker Desktop and made a sign in. This is the snapshot of the Docker Desktop
@@ -47,8 +46,17 @@ Welcome to the 7376221SE133_22AM0XG wiki!
 ## 17.docker pull nitheeshkumarm/flask-hello-world(inspect my image)
 ![Screenshot 2024-08-14 215311](https://github.com/user-attachments/assets/3e5161aa-fc7f-4118-9867-470f798490f8)
 ![Screenshot 2024-08-14 215336](https://github.com/user-attachments/assets/16f2e932-880f-41ca-8292-e0ba6a350be7)
+## 18.docker save -o nginx.tar nginx(to save a tar file)
+![Screenshot 2024-08-14 215948](https://github.com/user-attachments/assets/d5078c68-a94c-4b75-88a9-e4efc9a7cdda)
+## 19.docker load -i nginx.tar(to load the tar file)
+![Screenshot 2024-08-14 220141](https://github.com/user-attachments/assets/7066c93a-d502-4c98-8c6a-19f21cedf0ec)
+## 20.docker rename gallant_newton jackie(to rename the file)
+![Screenshot 2024-08-14 220437](https://github.com/user-attachments/assets/d6474911-4e26-43b6-b6c9-c86f4230da29)
+## 21.docker history sarveshsekar11/flask-hi(command to check the history of the image)
+![Screenshot 2024-08-14 220627](https://github.com/user-attachments/assets/5c8d2968-d58b-45e8-ba46-bad730668137)
+![Screenshot 2024-08-14 220730](https://github.com/user-attachments/assets/181c76ac-345c-4fd0-af00-106e67e8440c)
 
-
+# DOCKERIZING THE MACHINE LEARNING MODEL:
 
 
 
