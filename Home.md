@@ -41,6 +41,12 @@ Welcome to the 7376221SE133_22AM0XG wiki!
 ## 15.docker push nitheeshkumarm/flask-hello-world:latest(command to push the docker image to the DockerHub)
 ![image](https://github.com/user-attachments/assets/1611047d-3d9d-41d8-b2f7-6072a23d1eed)
 ![Screenshot 2024-08-14 212615](https://github.com/user-attachments/assets/90a29692-0d7c-4247-b680-13f4a5c90413)
+## 16.docker pull sarveshsekar11/flask-hi(pull&inspect my friends image)
+![Screenshot 2024-08-14 214636](https://github.com/user-attachments/assets/cf7861f7-7703-4beb-84c5-83b3246aca07)
+![Screenshot 2024-08-14 214739](https://github.com/user-attachments/assets/4a5f902b-c691-4e57-942d-1bc32ee853e3)
+## 17.docker pull nitheeshkumarm/flask-hello-world(inspect my image)
+![Screenshot 2024-08-14 215311](https://github.com/user-attachments/assets/3e5161aa-fc7f-4118-9867-470f798490f8)
+![Screenshot 2024-08-14 215336](https://github.com/user-attachments/assets/16f2e932-880f-41ca-8292-e0ba6a350be7)
 
 
 
