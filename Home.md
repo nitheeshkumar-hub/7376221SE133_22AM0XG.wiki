@@ -1,4 +1,6 @@
 
+![Screenshot 2024-08-14 204640](https://github.com/user-attachments/assets/16238f43-a5a5-4b4d-8e53-269fdb374908)
+
 ![Screenshot 2024-08-14 204640](https://github.com/user-attachments/assets/dfb489e1-32db-4fb2-806e-73ba640309c0)
 Welcome to the 7376221SE133_22AM0XG wiki!
 # Step 1: Created Accounts in DockerHub ,LinkedIn ,GitHub.
@@ -22,6 +24,7 @@ Welcome to the 7376221SE133_22AM0XG wiki!
 ## 7.docker pull nginx (command to pull a docker image)
 ![Screenshot 2024-08-14 204227](https://github.com/user-attachments/assets/a5179049-57c9-42b9-8828-8302f29a3188)
 ## 8.docker images(for finding the images that present in docker)
+![Screenshot 2024-08-14 204640](https://github.com/user-attachments/assets/d38684d5-818e-4d5b-a5b2-67a1ee878b72)
 
 
 
