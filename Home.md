@@ -34,6 +34,13 @@ Welcome to the 7376221SE133_22AM0XG wiki!
 ![Screenshot 2024-08-14 210204](https://github.com/user-attachments/assets/088da679-f688-4d88-9ab7-6d59111d06ab)
 ## 14.docker build -t nitheeshkumarm/flash-hello-world .(command used to build the Dockerfile and make it an image)
 ![Screenshot 2024-08-13 111019](https://github.com/user-attachments/assets/4898cf17-fa35-487f-9f8b-e1108e73116c)
+## Ran the flask application using py hell0-world.py andprint the name and roll no. in the route localhost:5000/getdetails
+![Screenshot 2024-08-13 111046](https://github.com/user-attachments/assets/b1ff2468-bcd3-43dd-b829-5019117bf5f6)
+![Screenshot 2024-08-13 111229](https://github.com/user-attachments/assets/c4e991af-326d-4df2-b08d-248e2769bb8a)
+![Screenshot 2024-08-13 111305](https://github.com/user-attachments/assets/1b77b925-ef31-4ba5-9f12-5e3f9763d815)
+## 15.docker push nitheeshkumarm/flask-hello-world:latest(command to push the docker image to the DockerHub)
+![image](https://github.com/user-attachments/assets/1611047d-3d9d-41d8-b2f7-6072a23d1eed)
+![Screenshot 2024-08-14 212615](https://github.com/user-attachments/assets/90a29692-0d7c-4247-b680-13f4a5c90413)
 
 
 
