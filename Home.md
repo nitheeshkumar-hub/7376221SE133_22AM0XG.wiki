@@ -1,3 +1,5 @@
+
+![Screenshot 2024-08-14 204640](https://github.com/user-attachments/assets/dfb489e1-32db-4fb2-806e-73ba640309c0)
 Welcome to the 7376221SE133_22AM0XG wiki!
 # Step 1: Created Accounts in DockerHub ,LinkedIn ,GitHub.
 # Step 2 : Install Docker Desktop and made a sign in. This is the snapshot of the Docker Desktop
