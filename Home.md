@@ -13,7 +13,13 @@ Welcome to the 7376221SE133_22AM0XG wiki!
 ![Screenshot 2024-08-14 203308](https://github.com/user-attachments/assets/fafddf39-963a-4227-a1a4-f2184502e957)
 ## 3.docker --help
 ![Screenshot 2024-08-14 203414](https://github.com/user-attachments/assets/cfa11ca2-5afc-4598-ac4b-27e8644defd4)
-
+## docker login & docker logout
+![Screenshot 2024-08-14 203710](https://github.com/user-attachments/assets/42562a36-4c95-4f04-b265-4daa6fb432d8)
+## 6.docker search nginix
+![Screenshot 2024-08-14 203844](https://github.com/user-attachments/assets/515bae79-bf28-421b-9c26-2aca834452b5)
+## 7.docker pull nginx (command to pull a docker image)
+![Screenshot 2024-08-14 204227](https://github.com/user-attachments/assets/a5179049-57c9-42b9-8828-8302f29a3188)
+## 8.docker images(for finding the images that present in docker)
 
 
 
