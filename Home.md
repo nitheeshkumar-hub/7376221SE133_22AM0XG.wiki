@@ -58,5 +58,10 @@ Welcome to the 7376221SE133_22AM0XG wiki!
 
 # DOCKERIZING THE MACHINE LEARNING MODEL:
 
-
-
+![Screenshot 2024-08-13 143119](https://github.com/user-attachments/assets/ae1282b7-c54e-4710-8dbf-febac34a52d1)
+![Screenshot 2024-08-13 143151](https://github.com/user-attachments/assets/b6dcd798-1826-4b10-a75f-c1997e593e64)
+![Screenshot 2024-08-13 143222](https://github.com/user-attachments/assets/cdc50a06-b093-4f96-8c55-67b87396253e)
+![Screenshot 2024-08-13 143249](https://github.com/user-attachments/assets/9ec2557b-2a30-48bd-9370-cf26fc22ee6f)
+![Screenshot 2024-08-13 160006](https://github.com/user-attachments/assets/4fa118de-0036-4288-a8ed-d788cec126ae)
+![Screenshot 2024-08-13 155940](https://github.com/user-attachments/assets/92d69ac3-6a29-4e97-b522-6e194e10e024)
+![Screenshot 2024-08-14 221432](https://github.com/user-attachments/assets/117dc217-93d6-4e18-a9d3-4945d54a27d2)
