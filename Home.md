@@ -1,7 +1,4 @@
 
-![Screenshot 2024-08-14 204640](https://github.com/user-attachments/assets/16238f43-a5a5-4b4d-8e53-269fdb374908)
-
-![Screenshot 2024-08-14 204640](https://github.com/user-attachments/assets/dfb489e1-32db-4fb2-806e-73ba640309c0)
 Welcome to the 7376221SE133_22AM0XG wiki!
 # Step 1: Created Accounts in DockerHub ,LinkedIn ,GitHub.
 # Step 2 : Install Docker Desktop and made a sign in. This is the snapshot of the Docker Desktop
@@ -25,6 +22,19 @@ Welcome to the 7376221SE133_22AM0XG wiki!
 ![Screenshot 2024-08-14 204227](https://github.com/user-attachments/assets/a5179049-57c9-42b9-8828-8302f29a3188)
 ## 8.docker images(for finding the images that present in docker)
 ![Screenshot 2024-08-14 204640](https://github.com/user-attachments/assets/d38684d5-818e-4d5b-a5b2-67a1ee878b72)
+## 9.docker ps (to list the containers)
+![Screenshot 2024-08-14 205021](https://github.com/user-attachments/assets/bf64012e-0a72-4d5b-af40-6d7048d64cc1)
+## 10.docker run -itd nginx(command to create container)
+![Screenshot 2024-08-14 205157](https://github.com/user-attachments/assets/d93bceb7-25a2-4779-80e2-055987f43180)
+## 11.docker stop
+![Screenshot 2024-08-14 205840](https://github.com/user-attachments/assets/0e5297f4-09a6-4a12-837c-36fff8c84b04)
+## 12.docker restart
+![Screenshot 2024-08-14 205926](https://github.com/user-attachments/assets/a8c0da4a-2b32-46be-aaf0-5c1377ef9d40)
+## 13.docker run -itd -p 80:80 nginx( to run the container in the port)
+![Screenshot 2024-08-14 210204](https://github.com/user-attachments/assets/088da679-f688-4d88-9ab7-6d59111d06ab)
+## 14.docker build -t nitheeshkumarm/flash-hello-world .(command used to build the Dockerfile and make it an image)
+![Screenshot 2024-08-13 111019](https://github.com/user-attachments/assets/4898cf17-fa35-487f-9f8b-e1108e73116c)
+
 
 
 
